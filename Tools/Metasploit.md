@@ -18,3 +18,15 @@
 - Then with the help of use command you will use the option ( use xyz )
 - show options to check what to set
 - then exploit -z or run command to run
+
+# Exploitation
+
+- Port Scanning
+- Vulnerabilities scanning - msf6 > use auxiliary/scanner/vnc/ use auxiliary/scanner/vnc/ard_root_pw    use auxiliary/scanner/vnc/vnc_login      use auxiliary/scanner/vnc/vnc_none_auth msf6 > use auxiliary/scanner/vnc/
+- Exploitation - exploit/windows/smb/ms17_010_eternalblue
+
+# Meterpreter
+
+- Meterpreter is a Metasploit payload that supports the penetration testing process with many valuable components. Meterpreter will run on the target system and act as an agent within a command and control architecture. You will interact with the target operating system and files and use Meterpreter's specialized commands.
+
+- Meterpreter also aims to avoid being detected by network-based IPS (Intrusion Prevention System) and IDS (Intrusion Detection System) solutions by using encrypted communication with the server where Metasploit runs (typically your attacking machine)
