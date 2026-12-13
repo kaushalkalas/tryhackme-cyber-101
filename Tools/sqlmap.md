@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/78e36e8c-f496-4c07-a460-6d6fc9c7e922" /># sqlmap
+# sqlmap
 
 - SQLMap is an automated tool for detecting and exploiting SQL injection vulnerabilities in web applications. It simplifies the process of identifying these vulnerabilities.
 - sqlmap -u http://sqlmaptesting.thm/search/cat=1
